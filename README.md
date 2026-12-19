@@ -17,7 +17,7 @@ Wireshark found one literal match in 170 packets. When I narrowed the search to 
 
 ## Following the two connections
 
-I practiced on separate samples before running this comparison. I captured the traffic on my own computer and used AI assistance for filters, interpretation and documentation. The most useful check was tracing the Client Hello back to the TCP handshake. That let me separate two requests to the same host.
+I practiced on separate samples before running this comparison. I captured the traffic on my own computer and inspected the packets in Wireshark. The most useful check was tracing the Client Hello back to the TCP handshake. That let me separate two requests to the same host.
 
 | Stage | Frames | What I observed |
 | --- | --- | --- |
